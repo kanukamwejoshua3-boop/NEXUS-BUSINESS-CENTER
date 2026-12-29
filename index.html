@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Business Center</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #17283b;
+    }
+
+    header {
+      background: #102b46;
+      color: white;
+      padding: 22px 18px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 30px;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      color: #d9b66f;
+      margin-top: 6px;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background: #183b5b;
+      padding: 15px 8px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 9px;
+      font-size: 13px;
+    }
+
+    .hero {
+      background: #102b46;
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #dce5ed;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .hero a {
+      display: inline-block;
+      background: #d9b66f;
+      color: #102b46;
+      padding: 13px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 40px 18px;
+      text-align: center;
+    }
+
+    .section h2 {
+      margin-bottom: 12px;
+      color: #102b46;
+    }
+
+    .section-intro {
+      color: #64748b;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 15px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .service-card {
+      background: white;
+      padding: 23px 12px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px #0000000d;
+    }
+
+    .service-card .icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .service-card h3 {
+      color: #102b46;
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .tuition {
+      background: #e9eef4;
+    }
+
+    .contact {
+      background: white;
+    }
+
+    footer {
+      background: #102b46;
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    footer span {
+      color: #d9b66f;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>NEXUS</h1>
+    <p>BUSINESS CENTER</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#tuition">Tuition</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>Welcome to Nexus</h2>
+    <p>
+      Your everyday business partner.<br>
+      Quality services, essential products
+      and academic excellence.
+    </p>
+    <a href="#services">Explore Our Services</a>
+  </section>
+
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <p class="section-intro">
+      Convenient services designed to meet your everyday needs.
+    </p>
+
+    <div class="services">
+
+      <div class="service-card">
+        <div class="icon">🖨️</div>
+        <h3>Printing Services</h3>
+        <p>Printing, photocopying, typing and scanning.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">💳</div>
+        <h3>Mobile Money</h3>
+        <p>Convenient mobile money services.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🛍️</div>
+        <h3>Products & Supplies</h3>
+        <p>Stationery, clothing, cosmetics and groceries.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">📚</div>
+        <h3>Academic Tuition</h3>
+        <p>Quality mathematics and physics tutoring.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <h2>Products & Supplies</h2>
+    <p class="section-intro">
+      Browse our range of everyday essentials.
+      More products will be added regularly.
+    </p>
+  </section>
+
+  <section class="section tuition" id="tuition">
+    <h2>Nexus Academic Centre</h2>
+    <p class="section-intro">
+      Helping students achieve academic excellence
+      through physical mathematics and physics tuition.
+    </p>
+    <a href="#contact">Enquire About Tuition</a>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2>Contact Nexus</h2>
+    <p class="section-intro">
+      Located at Mulungushi University, Zambia.<br>
+      Serving students and the general public.
+    </p>
+  </section>
+
+  <footer>
+    <h3>NEXUS BUSINESS CENTER</h3>
+    <p>Your Everyday Business Partner</p>
+    <p>© 2026 Nexus Business Center. All rights reserved.</p>
+    <span>Services • Commerce • Education</span>
+  </footer>
+
+</body>
+</html>
